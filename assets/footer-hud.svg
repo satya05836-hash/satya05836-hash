@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-labelledby="foot-title foot-desc">
+  <title id="foot-title">Satya Prakash Engineering Philosophy Footer</title>
+  <desc id="foot-desc">Closing banner: Automate with Terraform, Govern with EPAC, Secure with Zero-Public-Exposure, Observe Everything.</desc>
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0A1B33"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+  </style>
+  <rect width="1200" height="130" rx="16" fill="url(#footGrad)" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="40" y="127" width="1120" height="3" rx="1.5" fill="url(#footAccent)"/>
+  <text x="600" y="54" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">Automate with Terraform · Govern with EPAC · Zero Public Exposure</text>
+  <text x="600" y="88" text-anchor="middle" class="mono" font-size="13" fill="#67E8F9">SATYA PRAKASH  |  DEVSECOPS ENGINEER  |  SATYA05836@GMAIL.COM  |  +91 9758092102</text>
+</svg>
