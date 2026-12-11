@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 315" width="1200" height="315" role="img" aria-labelledby="term-title term-desc">
+  <title id="term-title">Satya Prakash — Split DevSecOps Terminal Profile</title>
+  <desc id="term-desc">Left terminal shows identity.yml with current role at Ericsson Noida, prior Cloud Engineer role at Huawei GSC Bangalore, and network roots. Right terminal shows live EPAC and Terraform compliance checks.</desc>
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Left Terminal -->
+  <rect x="0" y="0" width="588" height="315" rx="14" fill="url(#termBg)" stroke="#1E3A5F" stroke-width="1.4"/>
+  <path d="M0,14 A14,14 0 0,1 14,0 L574,0 A14,14 0 0,1 588,14 L588,36 L0,36 Z" fill="#0F172A"/>
+  <circle cx="22" cy="18" r="5.5" fill="#EF4444"/>
+  <circle cx="40" cy="18" r="5.5" fill="#F59E0B"/>
+  <circle cx="58" cy="18" r="5.5" fill="#10B981"/>
+  <text x="300" y="22" text-anchor="middle" class="mono" font-size="12" fill="#94A3B8">satya@azure-devsecops: ~/identity.yml</text>
+
+  <text x="22" y="66" class="mono" font-size="13" fill="#06B6D4">$ cat ~/identity.yml</text>
+  <text x="22" y="94" class="mono" font-size="12.5" fill="#7DD3FC">engineer:      <tspan fill="#F8FAFC">"Satya Prakash"</tspan></text>
+  <text x="22" y="118" class="mono" font-size="12.5" fill="#7DD3FC">current_role:  <tspan fill="#34D399">"DevOps Engineer @ Ericsson, Noida"</tspan></text>
+  <text x="22" y="142" class="mono" font-size="12.5" fill="#7DD3FC">prior_cloud:   <tspan fill="#E2E8F0">"Cloud Engineer @ Huawei GSC Bangalore"</tspan></text>
+  <text x="22" y="166" class="mono" font-size="12.5" fill="#7DD3FC">foundation:    <tspan fill="#CBD5E1">"5 Yrs Network &amp; Integration (Huawei/Olwen/Nutek)"</tspan></text>
+  <text x="22" y="190" class="mono" font-size="12.5" fill="#7DD3FC">core_stack:    <tspan fill="#FDE68A">["Azure", "Terraform", "EPAC", "Azure DevOps"]</tspan></text>
+  <text x="22" y="214" class="mono" font-size="12.5" fill="#7DD3FC">security_mode: <tspan fill="#34D399">"Zero-Public-Exposure (Private Endpoints + PIM)"</tspan></text>
+  <text x="22" y="238" class="mono" font-size="12.5" fill="#7DD3FC">sec_scanners:  <tspan fill="#F8FAFC">["SonarQube", "Checkmarx", "GitLeaks", "TruffleHog"]</tspan></text>
+  <text x="22" y="262" class="mono" font-size="12.5" fill="#7DD3FC">observability: <tspan fill="#93C5FD">["Prometheus", "Grafana", "Azure Monitor", "Log Analytics"]</tspan></text>
+  <text x="22" y="292" class="mono" font-size="12.5" fill="#64748B"># Philosophy: Automate first. Drift zero. Zero-downtime always.</text>
+
+  <!-- Right Terminal -->
+  <rect x="612" y="0" width="588" height="315" rx="14" fill="url(#termBg)" stroke="#1E3A5F" stroke-width="1.4"/>
+  <path d="M612,14 A14,14 0 0,1 626,0 L1186,0 A14,14 0 0,1 1200,14 L1200,36 L612,36 Z" fill="#0F172A"/>
+  <circle cx="634" cy="18" r="5.5" fill="#EF4444"/>
+  <circle cx="652" cy="18" r="5.5" fill="#F59E0B"/>
+  <circle cx="670" cy="18" r="5.5" fill="#10B981"/>
+  <text x="912" y="22" text-anchor="middle" class="mono" font-size="12" fill="#94A3B8">azure-pipelines: epac-governance &amp; tf-drift</text>
+
+  <text x="634" y="66" class="mono" font-size="13" fill="#10B981">$ epac-plan --mg-root prod --check-drift</text>
+  <text x="634" y="94" class="mono" font-size="12.5" fill="#94A3B8">[1/5] Loading CAF Management Group hierarchy...... <tspan fill="#10B981">OK</tspan></text>
+  <text x="634" y="118" class="mono" font-size="12.5" fill="#94A3B8">[2/5] Validating Terraform remote state &amp; locks... <tspan fill="#10B981">0 DRIFT</tspan></text>
+  <text x="634" y="142" class="mono" font-size="12.5" fill="#94A3B8">[3/5] Auditing PaaS Private Endpoints (SQL/KV/ACR) <tspan fill="#10B981">ENFORCED</tspan></text>
+  <text x="634" y="166" class="mono" font-size="12.5" fill="#94A3B8">[4/5] Running SAST &amp; Secret Gates (Sonar/GitLeaks) <tspan fill="#10B981">PASSED</tspan></text>
+  <text x="634" y="190" class="mono" font-size="12.5" fill="#94A3B8">[5/5] Verifying ASR + Azure Backup RTO/RPO SLA.... <tspan fill="#10B981">READY</tspan></text>
+
+  <rect x="634" y="212" width="544" height="82" rx="8" fill="#081C1B" stroke="#065F46" stroke-width="1"/>
+  <text x="650" y="236" class="mono" font-size="12.5" font-weight="700" fill="#34D399">SUMMARY: Landing Zone &amp; Policy Compliance = 100%</text>
+  <text x="650" y="258" class="mono" font-size="12" fill="#A7F3D0">  + Custom Policies / Initiatives / Exemptions synced via PR</text>
+  <text x="650" y="278" class="mono" font-size="12" fill="#A7F3D0">  + Least-privilege RBAC + Entra ID PIM + MFA verified</text>
+</svg>
