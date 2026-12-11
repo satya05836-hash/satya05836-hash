@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="pipe-title pipe-desc">
+  <title id="pipe-title">Shift-Left DevSecOps CI/CD Pipeline Architecture</title>
+  <desc id="pipe-desc">Six-stage automated CI/CD pipeline: Git/JIRA PR, Terraform validation, SAST and Secret Scanning (SonarQube, Checkmarx, GitLeaks, TruffleHog), EPAC Policy Plan, Multi-Stage Release, and Observability Feedback.</desc>
+  <defs>
+    <marker id="arrPipe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+  </style>
+
+  <rect width="1200" height="280" rx="16" fill="#070C17" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="28" y="34" class="mono" font-size="12.5" font-weight="700" fill="#38BDF8">SHIFT-LEFT DEVSECOPS RELEASE PIPELINE  ·  AZURE DEVOPS · GITHUB ACTIONS · JENKINS</text>
+
+  <!-- Stage 1 -->
+  <rect x="28" y="58" width="172" height="156" rx="10" fill="#0C172B" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="114" y="84" text-anchor="middle" class="mono" font-size="11" fill="#60A5FA">STAGE 01</text>
+  <text x="114" y="108" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Code &amp; PR</text>
+  <text x="114" y="136" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Git / Azure Repos</text>
+  <text x="114" y="156" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Branch Strategy</text>
+  <text x="114" y="176" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">JIRA Traceability</text>
+  <text x="114" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#93C5FD">Peer Review Gate</text>
+
+  <line x1="200" y1="136" x2="220" y2="136" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrPipe)"/>
+
+  <!-- Stage 2 -->
+  <rect x="224" y="58" width="172" height="156" rx="10" fill="#0C172B" stroke="#06B6D4" stroke-width="1.3"/>
+  <text x="310" y="84" text-anchor="middle" class="mono" font-size="11" fill="#22D3EE">STAGE 02</text>
+  <text x="310" y="108" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Secret Scan</text>
+  <text x="310" y="136" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">GitLeaks</text>
+  <text x="310" y="156" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">TruffleHog</text>
+  <text x="310" y="176" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Credential Audit</text>
+  <text x="310" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#67E8F9">0 Leaked Secrets</text>
+
+  <line x1="396" y1="136" x2="416" y2="136" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrPipe)"/>
+
+  <!-- Stage 3 -->
+  <rect x="420" y="58" width="172" height="156" rx="10" fill="#0C172B" stroke="#8B5CF6" stroke-width="1.3"/>
+  <text x="506" y="84" text-anchor="middle" class="mono" font-size="11" fill="#A78BFA">STAGE 03</text>
+  <text x="506" y="108" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">SAST &amp; Lint</text>
+  <text x="506" y="136" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">SonarQube</text>
+  <text x="506" y="156" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Checkmarx</text>
+  <text x="506" y="176" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">TF fmt / validate</text>
+  <text x="506" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#C4B5FD">Quality Gate Pass</text>
+
+  <line x1="592" y1="136" x2="612" y2="136" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrPipe)"/>
+
+  <!-- Stage 4 -->
+  <rect x="616" y="58" width="172" height="156" rx="10" fill="#0A211E" stroke="#10B981" stroke-width="1.3"/>
+  <text x="702" y="84" text-anchor="middle" class="mono" font-size="11" fill="#34D399">STAGE 04</text>
+  <text x="702" y="108" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">EPAC &amp; Plan</text>
+  <text x="702" y="136" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Policy Definitions</text>
+  <text x="702" y="156" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Initiatives &amp; Plans</text>
+  <text x="702" y="176" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Terraform Plan</text>
+  <text x="702" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#6EE7B7">Drift Guardrails</text>
+
+  <line x1="788" y1="136" x2="808" y2="136" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrPipe)"/>
+
+  <!-- Stage 5 -->
+  <rect x="812" y="58" width="172" height="156" rx="10" fill="#0C172B" stroke="#0EA5E9" stroke-width="1.3"/>
+  <text x="898" y="84" text-anchor="middle" class="mono" font-size="11" fill="#38BDF8">STAGE 05</text>
+  <text x="898" y="108" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Deploy &amp; Config</text>
+  <text x="898" y="136" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Terraform Apply</text>
+  <text x="898" y="156" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Ansible Playbooks</text>
+  <text x="898" y="176" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Docker / AKS Helm</text>
+  <text x="898" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#7DD3FC">Zero-Downtime</text>
+
+  <line x1="984" y1="136" x2="1004" y2="136" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrPipe)"/>
+
+  <!-- Stage 6 -->
+  <rect x="1008" y="58" width="164" height="156" rx="10" fill="#1C160B" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="1090" y="84" text-anchor="middle" class="mono" font-size="11" fill="#FBBF24">STAGE 06</text>
+  <text x="1090" y="108" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Observe &amp; DR</text>
+  <text x="1090" y="136" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Prometheus</text>
+  <text x="1090" y="156" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Grafana Alerts</text>
+  <text x="1090" y="176" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Azure Monitor</text>
+  <text x="1090" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#FCD34D">Fast MTTR &amp; RCA</text>
+
+  <!-- Bottom Telemetry Strip -->
+  <rect x="28" y="228" width="1144" height="34" rx="8" fill="#0B1426" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="600" y="249" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">Migrated Classic Release Pipelines → Standardized YAML &amp; GitHub Actions Templates  |  Automated Remote State + Security Gates</text>
+</svg>
