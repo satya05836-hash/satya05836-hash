@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 215" width="1200" height="215" role="img" aria-labelledby="gh-title gh-desc">
+  <title id="gh-title">GitHub Engineering Snapshot for @satya05836-hash</title>
+  <desc id="gh-desc">Summary of Satya Prakash GitHub repositories, primary infrastructure languages (HCL Terraform, PowerShell, YAML), and automation labs.</desc>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+  </style>
+  <rect width="1200" height="215" rx="16" fill="#070C17" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="28" y="34" class="mono" font-size="12.5" font-weight="700" fill="#06B6D4">GITHUB TELEMETRY // @satya05836-hash</text>
+  <text x="1172" y="34" text-anchor="end" class="mono" font-size="11" fill="#64748B">LIVE WORKFLOW SYNC READY</text>
+
+  <rect x="28" y="54" width="265" height="134" rx="12" fill="#0B1324" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="48" y="84" class="mono" font-size="11.5" fill="#94A3B8">PUBLIC REPOSITORIES</text>
+  <text x="48" y="130" class="sans" font-size="42" font-weight="800" fill="#38BDF8">8+</text>
+  <text x="48" y="164" class="sans" font-size="12.5" fill="#CBD5E1">Terraform · CI/CD · PowerShell</text>
+
+  <rect x="313" y="54" width="420" height="134" rx="12" fill="#0B1324" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="333" y="84" class="mono" font-size="11.5" fill="#94A3B8">PRIMARY INFRASTRUCTURE STACK</text>
+  <rect x="333" y="102" width="380" height="14" rx="7" fill="#1E293B"/>
+  <rect x="333" y="102" width="210" height="14" rx="7" fill="#7B42BC"/>
+  <rect x="543" y="102" width="110" height="14" fill="#012456"/>
+  <rect x="653" y="102" width="60" height="14" rx="7" fill="#06B6D4"/>
+  <circle cx="341" cy="142" r="5" fill="#7B42BC"/><text x="354" y="146" class="mono" font-size="12" fill="#E2E8F0">HCL / Terraform (55%)</text>
+  <circle cx="521" cy="142" r="5" fill="#3B82F6"/><text x="534" y="146" class="mono" font-size="12" fill="#E2E8F0">PowerShell (29%)</text>
+  <circle cx="341" cy="168" r="5" fill="#06B6D4"/><text x="354" y="172" class="mono" font-size="12" fill="#E2E8F0">YAML / Pipelines (16%)</text>
+
+  <rect x="753" y="54" width="419" height="134" rx="12" fill="#0B1324" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="773" y="84" class="mono" font-size="11.5" fill="#94A3B8">PINNED AUTOMATION LABS</text>
+  <text x="773" y="114" class="mono" font-size="12.5" fill="#34D399">▸ automaticTFvars (PowerShell + TF)</text>
+  <text x="773" y="140" class="mono" font-size="12.5" fill="#38BDF8">▸ Daily_CICD_Pratice (Parent/Child HCL)</text>
+  <text x="773" y="166" class="mono" font-size="12.5" fill="#A78BFA">▸ my1stRG-Project_Git (GH Actions + TF)</text>
+</svg>
