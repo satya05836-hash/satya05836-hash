@@ -1,0 +1,34 @@
+name: Profile Telemetry & Lint
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-sync:
+    name: Validate SVGs & Markdown
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate SVG XML integrity
+        run: |
+          python3 -c "
+          import glob, xml.etree.ElementTree as ET
+          for f in sorted(glob.glob('assets/*.svg')):
+              ET.parse(f)
+              print('Valid SVG:', f)
+          "
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Markdown check
+        run: npx markdownlint-cli "**/*.md" --ignore node_modules || true
