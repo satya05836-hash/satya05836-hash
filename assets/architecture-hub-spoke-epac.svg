@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Enterprise Azure Landing Zone, EPAC Governance &amp; Zero-Public-Exposure Blueprint</title>
+  <desc id="arch-desc">Architectural blueprint showing Entra ID &amp; EPAC governance at top, Hub VNet ingress/egress controls in the center, Spoke Workloads with Private Endpoints below, and DR/Monitoring telemetry on the right.</desc>
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0A1428"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#06B6D4"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+  </style>
+
+  <rect width="1200" height="540" rx="16" fill="url(#archBg)" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="34" class="mono" font-size="13" font-weight="700" fill="#06B6D4">BLUEPRINT // CAF AZURE LANDING ZONE · EPAC GOVERNANCE · ZERO-PUBLIC-EXPOSURE</text>
+  <text x="1172" y="34" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">TERRAFORM REMOTE STATE + WORKSPACES</text>
+
+  <!-- Layer 1: Identity & EPAC Governance Plane -->
+  <rect x="28" y="52" width="1144" height="92" rx="12" fill="#0B1528" stroke="#1D4ED8" stroke-width="1.3"/>
+  <text x="46" y="74" class="mono" font-size="11.5" font-weight="700" fill="#60A5FA">GOVERNANCE &amp; IDENTITY CONTROL PLANE</text>
+
+  <rect x="46" y="86" width="250" height="44" rx="8" fill="#101D36" stroke="#3B82F6" stroke-width="1"/>
+  <text x="171" y="106" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">Entra ID · MFA · PIM · RBAC</text>
+  <text x="171" y="122" text-anchor="middle" class="mono" font-size="10.5" fill="#93C5FD">Least-Privilege Custom Roles</text>
+
+  <rect x="316" y="86" width="278" height="44" rx="8" fill="#0A211E" stroke="#10B981" stroke-width="1"/>
+  <text x="455" y="106" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">EPAC (Policy as Code)</text>
+  <text x="455" y="122" text-anchor="middle" class="mono" font-size="10.5" fill="#6EE7B7">PowerShell + Azure DevOps CI/CD</text>
+
+  <rect x="614" y="86" width="268" height="44" rx="8" fill="#101D36" stroke="#06B6D4" stroke-width="1"/>
+  <text x="748" y="106" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">Management Groups</text>
+  <text x="748" y="122" text-anchor="middle" class="mono" font-size="10.5" fill="#67E8F9">Platform · LandingZones · Sandbox</text>
+
+  <rect x="902" y="86" width="250" height="44" rx="8" fill="#101D36" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="1027" y="106" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">Modular Terraform IaC</text>
+  <text x="1027" y="122" text-anchor="middle" class="mono" font-size="10.5" fill="#C4B5FD">Remote State + Workspaces</text>
+
+  <!-- Vertical Connectors to Hub -->
+  <line x1="290" y1="144" x2="290" y2="178" stroke="#06B6D4" stroke-width="1.6" marker-end="url(#arrowCyan)"/>
+  <line x1="590" y1="144" x2="590" y2="178" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrowEmerald)"/>
+  <line x1="980" y1="144" x2="980" y2="178" stroke="#F59E0B" stroke-width="1.6" marker-end="url(#arrowAmber)"/>
+
+  <!-- Layer 2: Central Hub VNet (Left/Center) + Resilience/Telemetry (Right) -->
+  <rect x="28" y="182" width="760" height="148" rx="12" fill="#091529" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="46" y="206" class="mono" font-size="11.5" font-weight="700" fill="#22D3EE">CONNECTIVITY HUB VNET (SHARED INGRESS, SECURITY &amp; PRIVATE DNS)</text>
+
+  <rect x="46" y="220" width="166" height="44" rx="8" fill="#0F223D" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="129" y="240" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Front Door &amp; TM</text>
+  <text x="129" y="256" text-anchor="middle" class="mono" font-size="10" fill="#7DD3FC">Global Routing + WAF</text>
+
+  <rect x="228" y="220" width="174" height="44" rx="8" fill="#0F223D" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="315" y="240" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">App Gateway &amp; LB</text>
+  <text x="315" y="256" text-anchor="middle" class="mono" font-size="10" fill="#7DD3FC">L7 TLS / L4 Balancing</text>
+
+  <rect x="418" y="220" width="174" height="44" rx="8" fill="#0F223D" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="505" y="240" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Bastion &amp; VPN GW</text>
+  <text x="505" y="256" text-anchor="middle" class="mono" font-size="10" fill="#7DD3FC">Zero-RDP/SSH Exposure</text>
+
+  <rect x="608" y="220" width="162" height="44" rx="8" fill="#0F223D" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="689" y="240" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Private DNS &amp; NSG</text>
+  <text x="689" y="256" text-anchor="middle" class="mono" font-size="10" fill="#7DD3FC">Micro-Segmentation</text>
+
+  <rect x="46" y="276" width="724" height="38" rx="8" fill="#061926" stroke="#164E63" stroke-width="1"/>
+  <text x="408" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#A5F3FC">VNet Peering  ↔  Zero Public IPs on Workloads  ↔  Private Link Resolution</text>
+
+  <!-- Right Panel: DR & Observability -->
+  <rect x="812" y="182" width="360" height="330" rx="12" fill="#13121E" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="832" y="206" class="mono" font-size="11.5" font-weight="700" fill="#FBBF24">DR AUTOMATION &amp; OBSERVABILITY</text>
+
+  <rect x="832" y="222" width="320" height="74" rx="9" fill="#1D160B" stroke="#D97706" stroke-width="1"/>
+  <text x="848" y="246" class="sans" font-size="14" font-weight="700" fill="#FDE68A">Azure Site Recovery &amp; Backup</text>
+  <text x="848" y="266" class="sans" font-size="12" fill="#CBD5E1">Recovery Services Vault · Defined RTO/RPO</text>
+  <text x="848" y="284" class="mono" font-size="10.5" fill="#FCD34D">Terraform-Automated Failover Testing</text>
+
+  <rect x="832" y="310" width="320" height="90" rx="9" fill="#0D192B" stroke="#3B82F6" stroke-width="1"/>
+  <text x="848" y="334" class="sans" font-size="14" font-weight="700" fill="#93C5FD">Unified Telemetry &amp; Alerting</text>
+  <text x="848" y="355" class="sans" font-size="12" fill="#CBD5E1">Prometheus + Grafana + Azure Monitor</text>
+  <text x="848" y="373" class="sans" font-size="12" fill="#CBD5E1">Application Insights + Log Analytics</text>
+  <text x="848" y="390" class="mono" font-size="10.5" fill="#60A5FA">Proactive SLA Alerting &amp; Fast RCA</text>
+
+  <rect x="832" y="414" width="320" height="80" rx="9" fill="#0B1E1A" stroke="#10B981" stroke-width="1"/>
+  <text x="848" y="438" class="sans" font-size="14" font-weight="700" fill="#6EE7B7">Ansible &amp; AKS Workloads</text>
+  <text x="848" y="458" class="sans" font-size="12" fill="#CBD5E1">Docker · Kubernetes (AKS) · Helm</text>
+  <text x="848" y="476" class="mono" font-size="10.5" fill="#34D399">Hybrid Cloud Config Automation</text>
+
+  <!-- Connectors Hub -> Spokes -->
+  <line x1="210" y1="330" x2="210" y2="366" stroke="#10B981" stroke-width="1.8" marker-end="url(#arrowEmerald)"/>
+  <line x1="590" y1="330" x2="590" y2="366" stroke="#10B981" stroke-width="1.8" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Layer 3: Workload Spokes & Private Endpoints -->
+  <rect x="28" y="370" width="760" height="142" rx="12" fill="#071A17" stroke="#10B981" stroke-width="1.5"/>
+  <text x="46" y="394" class="mono" font-size="11.5" font-weight="700" fill="#34D399">WORKLOAD SPOKES &amp; ZERO-PUBLIC-EXPOSURE PaaS (PRIVATE ENDPOINTS ONLY)</text>
+
+  <rect x="46" y="410" width="166" height="82" rx="9" fill="#0C2621" stroke="#10B981" stroke-width="1.1"/>
+  <text x="129" y="435" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Azure SQL</text>
+  <text x="129" y="455" text-anchor="middle" class="mono" font-size="10.5" fill="#6EE7B7">Private Endpoint</text>
+  <text x="129" y="473" text-anchor="middle" class="mono" font-size="10" fill="#94A3B8">Public Access: OFF</text>
+
+  <rect x="228" y="410" width="174" height="82" rx="9" fill="#0C2621" stroke="#10B981" stroke-width="1.1"/>
+  <text x="315" y="435" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Azure Key Vault</text>
+  <text x="315" y="455" text-anchor="middle" class="mono" font-size="10.5" fill="#6EE7B7">Secrets &amp; Certs</text>
+  <text x="315" y="473" text-anchor="middle" class="mono" font-size="10" fill="#94A3B8">Private Link + RBAC</text>
+
+  <rect x="418" y="410" width="174" height="82" rx="9" fill="#0C2621" stroke="#10B981" stroke-width="1.1"/>
+  <text x="505" y="435" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Container Registry</text>
+  <text x="505" y="455" text-anchor="middle" class="mono" font-size="10.5" fill="#6EE7B7">Private ACR</text>
+  <text x="505" y="473" text-anchor="middle" class="mono" font-size="10" fill="#94A3B8">AKS Pull via VNet</text>
+
+  <rect x="608" y="410" width="162" height="82" rx="9" fill="#0C2621" stroke="#10B981" stroke-width="1.1"/>
+  <text x="689" y="435" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Storage &amp; State</text>
+  <text x="689" y="455" text-anchor="middle" class="mono" font-size="10.5" fill="#6EE7B7">TF Remote Backend</text>
+  <text x="689" y="473" text-anchor="middle" class="mono" font-size="10" fill="#94A3B8">Private Endpoint</text>
+</svg>
