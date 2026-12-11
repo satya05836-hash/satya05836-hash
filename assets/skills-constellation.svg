@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 375" width="1200" height="375" role="img" aria-labelledby="skills-title skills-desc">
+  <title id="skills-title">Technical Arsenal Across 6 Core Engineering Domains</title>
+  <desc id="skills-desc">Grid of 6 engineering domains: Cloud &amp; Governance, IaC &amp; Automation, CI/CD &amp; DevSecOps, Identity &amp; Zero-Trust, Networking &amp; DR, Containers &amp; Observability.</desc>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="390" height="178" rx="14" fill="#091122" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="0" y="0" width="390" height="4" rx="2" fill="#06B6D4"/>
+  <text x="22" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Cloud &amp; Governance</text>
+  <line x1="22" y1="56" x2="368" y2="56" stroke="#1E293B" stroke-width="1"/>
+  <text x="22" y="84" class="sans" font-size="13.5" fill="#CBD5E1">▸ Microsoft Azure · AWS · GCP</text>
+  <text x="22" y="108" class="sans" font-size="13.5" fill="#CBD5E1">▸ CAF Landing Zones · Mgmt Groups</text>
+  <text x="22" y="132" class="sans" font-size="13.5" fill="#CBD5E1">▸ EPAC (Enterprise Policy as Code)</text>
+  <text x="22" y="156" class="sans" font-size="13.5" fill="#CBD5E1">▸ Azure Policy · Cost &amp; Governance</text>
+  <rect x="405" y="0" width="390" height="178" rx="14" fill="#091122" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="405" y="0" width="390" height="4" rx="2" fill="#10B981"/>
+  <text x="427" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">IaC &amp; Automation</text>
+  <line x1="427" y1="56" x2="773" y2="56" stroke="#1E293B" stroke-width="1"/>
+  <text x="427" y="84" class="sans" font-size="13.5" fill="#CBD5E1">▸ Terraform (Modules, State, Workspaces)</text>
+  <text x="427" y="108" class="sans" font-size="13.5" fill="#CBD5E1">▸ ARM Templates · Reusable Stacks</text>
+  <text x="427" y="132" class="sans" font-size="13.5" fill="#CBD5E1">▸ Ansible · SCCM Automation</text>
+  <text x="427" y="156" class="sans" font-size="13.5" fill="#CBD5E1">▸ PowerShell · Bash · Azure CLI · Python</text>
+  <rect x="810" y="0" width="390" height="178" rx="14" fill="#091122" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="810" y="0" width="390" height="4" rx="2" fill="#3B82F6"/>
+  <text x="832" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">CI/CD &amp; DevSecOps</text>
+  <line x1="832" y1="56" x2="1178" y2="56" stroke="#1E293B" stroke-width="1"/>
+  <text x="832" y="84" class="sans" font-size="13.5" fill="#CBD5E1">▸ Azure DevOps &amp; Azure Pipelines</text>
+  <text x="832" y="108" class="sans" font-size="13.5" fill="#CBD5E1">▸ GitHub Actions · Jenkins</text>
+  <text x="832" y="132" class="sans" font-size="13.5" fill="#CBD5E1">▸ SonarQube · Checkmarx (SAST)</text>
+  <text x="832" y="156" class="sans" font-size="13.5" fill="#CBD5E1">▸ GitLeaks · TruffleHog · Jira · Git</text>
+  <rect x="0" y="195" width="390" height="178" rx="14" fill="#091122" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="0" y="195" width="390" height="4" rx="2" fill="#8B5CF6"/>
+  <text x="22" y="237" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Identity &amp; Zero-Trust</text>
+  <line x1="22" y1="251" x2="368" y2="251" stroke="#1E293B" stroke-width="1"/>
+  <text x="22" y="279" class="sans" font-size="13.5" fill="#CBD5E1">▸ Entra ID · MFA · PIM · IAM</text>
+  <text x="22" y="303" class="sans" font-size="13.5" fill="#CBD5E1">▸ Custom &amp; Built-in RBAC Roles</text>
+  <text x="22" y="327" class="sans" font-size="13.5" fill="#CBD5E1">▸ Azure Key Vault (Secrets &amp; Certs)</text>
+  <text x="22" y="351" class="sans" font-size="13.5" fill="#CBD5E1">▸ Zero-Public-Exposure Private Endpoints</text>
+  <rect x="405" y="195" width="390" height="178" rx="14" fill="#091122" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="405" y="195" width="390" height="4" rx="2" fill="#F59E0B"/>
+  <text x="427" y="237" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Networking &amp; DR</text>
+  <line x1="427" y1="251" x2="773" y2="251" stroke="#1E293B" stroke-width="1"/>
+  <text x="427" y="279" class="sans" font-size="13.5" fill="#CBD5E1">▸ VNet Hub-Spoke · NSG · Private DNS</text>
+  <text x="427" y="303" class="sans" font-size="13.5" fill="#CBD5E1">▸ Front Door · App Gateway · Traffic Mgr</text>
+  <text x="427" y="327" class="sans" font-size="13.5" fill="#CBD5E1">▸ Load Balancer · Bastion · VPN Gateway</text>
+  <text x="427" y="351" class="sans" font-size="13.5" fill="#CBD5E1">▸ Azure Site Recovery · Backup · RTO/RPO</text>
+  <rect x="810" y="195" width="390" height="178" rx="14" fill="#091122" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="810" y="195" width="390" height="4" rx="2" fill="#EC4899"/>
+  <text x="832" y="237" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Containers &amp; Observability</text>
+  <line x1="832" y1="251" x2="1178" y2="251" stroke="#1E293B" stroke-width="1"/>
+  <text x="832" y="279" class="sans" font-size="13.5" fill="#CBD5E1">▸ Docker · Kubernetes (AKS) · Helm</text>
+  <text x="832" y="303" class="sans" font-size="13.5" fill="#CBD5E1">▸ Prometheus · Grafana Dashboards</text>
+  <text x="832" y="327" class="sans" font-size="13.5" fill="#CBD5E1">▸ Azure Monitor · Log Analytics</text>
+  <text x="832" y="351" class="sans" font-size="13.5" fill="#CBD5E1">▸ App Insights · Linux · VMware · Citrix</text>
+</svg>
